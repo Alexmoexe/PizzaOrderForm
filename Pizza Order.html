@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" 
+      content="text/html; charset=utf-8">
+<style>
+table, th, td {
+  border: 1px solid black;
+}
+</style>
+<title>Pizza and Games</title>
+</head>
+<body>
+<form>
+<h1>Pizza Ordering Form</h1>
+
+<h2>Contact Information</h2>
+<label  for="inputName">Name:</label>
+<input type="text" name="inputName" id="inputName">
+<br>
+<label  for="inputPhone">Phone:</label>
+<input type="tel" name="inputPhone" id="inputPhone">
+<br>
+<label  for="inputEmail">Email:</label>
+<input type="email" name="inputEmail" id="inputEmail">
+
+<h2>Select Pizza Size</h2>
+<select name="pizzaSize" id="pizzaSize">
+<option>Medium</option>
+<option>Large</option>
+<option>XLarge</option>
+</select>
+
+<h2>Select Sauce</h2>
+<input type="radio" name="sauceSelect"><label>Marinara</label><br>
+<input type="radio" name="sauceSelect"><label>Ranch</label><br>
+<input type="radio" name="sauceSelect"><label>No Sauce? :(</label><br>
+
+<h2>Select Toppings</h2>
+<input type="checkbox" id="topping1">
+<label for="topping1">Pepperoni</label>
+<input type="checkbox" id="topping2">
+<label for="topping2">Mushrooms</label><br>
+<input type="checkbox" id="topping3">
+<label for="topping3">Sausage</label>
+<input type="checkbox" id="topping4">
+<label for="topping4">Ham</label><br>
+<input type="checkbox" id="topping5">
+<label for="topping5">Pineapple</label>
+<input type="checkbox" id="topping6">
+<label for="topping4">Bell Peppers</label>
+
+<h2>Additional Instructions</h2>
+<textarea name="whatever">Add Instructions</textarea><br>
+<input type="submit" value="Submit">
+</form>
+
+<h3>List of My Favorite Games</h3>
+<table style="">
+	<tr>
+		<th>Developer</th>
+		<th>Title</th>
+		<th>Year</th>
+	</tr>
+	<tr>
+		<td>Re-Logic</td>
+		<td>Terraria</td>
+		<td>2011</td>
+	</tr>
+	<tr>
+		<td>Digital Extremes</td>
+		<td>Warframe</td>
+		<td>2013</td>
+	</tr>
+	<tr>
+		<td>Monolithsoft</td>
+		<td>Xenoblade Chronicles X</td>
+		<td>2015</td>
+	</tr>
+	<tfoot>
+	<tr>
+		<td colspan="3">Count: 3</td>
+	</tr>
+	</tfoot>
+	</table>
+</body>
+</html>
